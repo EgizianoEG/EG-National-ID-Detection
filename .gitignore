@@ -1,0 +1,280 @@
+# Visual Studio specific
+.vs/
+*.user
+*.suo
+*.userosscache
+*.sln.docstates
+
+# Build results
+bin/
+obj/
+[Bb]uild[Ll]og.*
+*.log
+*.tlog
+*.lastbuildstate
+
+# NuGet packages
+*.nupkg
+# The packages folder can be ignored because of Package Restore
+**/packages/*
+# Uncomment if you have NuGet Package Restore enabled for MSBuild
+#!**/packages/build/
+#!**/packages/repositories.config
+
+# Windows image file caches
+Thumbs.db
+ehthumbs.db
+
+# Folder config file
+Desktop.ini
+
+# Recycle Bin used on file shares
+$RECYCLE.BIN/
+
+# Windows Installer files
+*.cab
+*.msi
+*.msm
+*.msp
+
+# Windows shortcuts
+*.lnk
+
+# JetBrains Rider
+.idea/
+
+# Rider logs
+.idea/workspace.xml
+.idea/tasks.xml
+.idea/dictionaries
+.idea/libraries
+.idea/.rider.*
+
+# Rider project files
+.idea/modules.xml
+.idea/misc.xml
+.idea/vcs.xml
+.idea/workspace.xml
+
+# Rider run configurations
+.idea/runConfigurations/
+
+# Rider caches
+.idea/.idea_modules/
+.idea/.idea_modules.xml
+
+# Rider workspace
+.idea/workspace.xml
+
+# Rider project files
+.idea/modules.xml
+.idea/misc.xml
+.idea/vcs.xml
+.idea/workspace.xml
+
+# Rider run configurations
+.idea/runConfigurations/
+
+# Rider caches
+.idea/.idea_modules/
+.idea/.idea_modules.xml
+
+# Rider workspace
+.idea/workspace.xml
+
+# Rider project files
+.idea/modules.xml
+.idea/misc.xml
+.idea/vcs.xml
+.idea/workspace.xml
+
+# Rider run configurations
+.idea/runConfigurations/
+
+# Rider caches
+.idea/.idea_modules/
+.idea/.idea_modules.xml
+
+# Rider workspace
+.idea/workspace.xml
+
+# Rider project files
+.idea/modules.xml
+.idea/misc.xml
+.idea/vcs.xml
+.idea/workspace.xml
+
+# Rider run configurations
+.idea/runConfigurations/
+
+# Rider caches
+.idea/.idea_modules/
+.idea/.idea_modules.xml
+
+# Rider workspace
+.idea/workspace.xml
+
+# Rider project files
+.idea/modules.xml
+.idea/misc.xml
+.idea/vcs.xml
+.idea/workspace.xml
+
+# Rider run configurations
+.idea/runConfigurations/
+
+# Rider caches
+.idea/.idea_modules/
+.idea/.idea_modules.xml
+
+# Rider workspace
+.idea/workspace.xml
+
+# Rider project files
+.idea/modules.xml
+.idea/misc.xml
+.idea/vcs.xml
+.idea/workspace.xml
+
+# Rider run configurations
+.idea/runConfigurations/
+
+# Rider caches
+.idea/.idea_modules/
+.idea/.idea_modules.xml
+
+# Rider workspace
+.idea/workspace.xml
+
+# Rider project files
+.idea/modules.xml
+.idea/misc.xml
+.idea/vcs.xml
+.idea/workspace.xml
+
+# Rider run configurations
+.idea/runConfigurations/
+
+# Rider caches
+.idea/.idea_modules/
+.idea/.idea_modules.xml
+
+# Rider workspace
+.idea/workspace.xml
+
+# Rider project files
+.idea/modules.xml
+.idea/misc.xml
+.idea/vcs.xml
+.idea/workspace.xml
+
+# Rider run configurations
+.idea/runConfigurations/
+
+# Rider caches
+.idea/.idea_modules/
+.idea/.idea_modules.xml
+
+# Rider workspace
+.idea/workspace.xml
+
+# Rider project files
+.idea/modules.xml
+.idea/misc.xml
+.idea/vcs.xml
+.idea/workspace.xml
+
+# Rider run configurations
+.idea/runConfigurations/
+
+# Rider caches
+.idea/.idea_modules/
+.idea/.idea_modules.xml
+
+# Rider workspace
+.idea/workspace.xml
+
+# Rider project files
+.idea/modules.xml
+.idea/misc.xml
+.idea/vcs.xml
+.idea/workspace.xml
+
+# Rider run configurations
+.idea/runConfigurations/
+
+# Rider caches
+.idea/.idea_modules/
+.idea/.idea_modules.xml
+
+# Rider workspace
+.idea/workspace.xml
+
+# Rider project files
+.idea/modules.xml
+.idea/misc.xml
+.idea/vcs.xml
+.idea/workspace.xml
+
+# Rider run configurations
+.idea/runConfigurations/
+
+# Rider caches
+.idea/.idea_modules/
+.idea/.idea_modules.xml
+
+# Rider workspace
+.idea/workspace.xml
+
+# Rider project files
+.idea/modules.xml
+.idea/misc.xml
+.idea/vcs.xml
+.idea/workspace.xml
+
+# Rider run configurations
+.idea/runConfigurations/
+
+# Rider caches
+.idea/.idea_modules/
+.idea/.idea_modules.xml
+
+# Rider workspace
+.idea/workspace.xml
+
+# Rider project files
+.idea/modules.xml
+.idea/misc.xml
+.idea/vcs.xml
+.idea/workspace.xml
+
+# Rider run configurations
+.idea/runConfigurations/
+
+# Rider caches
+.idea/.idea_modules/
+.idea/.idea_modules.xml
+
+# Rider workspace
+.idea/workspace.xml
+
+# Rider project files
+.idea/modules.xml
+.idea/misc.xml
+.idea/vcs.xml
+.idea/workspace.xml
+
+# Rider run configurations
+.idea/runConfigurations/
+
+# Rider caches
+.idea/.idea_modules/
+.idea/.idea_modules.xml
+
+# Rider workspace
+.idea/workspace.xml
+
+# Rider project files
+.idea/modules.xml
+.idea/misc.xml
+.idea/v
